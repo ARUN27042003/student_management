@@ -1,0 +1,3 @@
+Maths: 85
+English: 90
+Computer: 95
